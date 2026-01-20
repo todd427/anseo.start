@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Anseo.irish — Calm. Local. Online.</title>
+  <meta name="description" content="Anseo.irish — A calm local conversation space, ATU Letterkenny first." />
+
+  <style>
+    :root{
+      --bg1:#d7ff1f;
+      --bg2:#27e46c;
+      --ink:#0b0f14;
+      --pill:#ffffff;
+      --pill-ink:#1a2230;
+      --shadow: 0 14px 40px rgba(0,0,0,.18);
+      --radius: 22px;
+    }
+
+    *{ box-sizing:border-box; }
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      color:var(--ink);
+      min-height:100vh;
+      background: radial-gradient(1200px 600px at 20% 10%, rgba(255,255,255,.35), transparent 60%),
+                  linear-gradient(165deg, var(--bg1), var(--bg2));
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:28px 14px;
+    }
+
+    .wrap{
+      width:min(980px, 100%);
+      display:grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap:28px;
+      align-items:center;
+    }
+
+    @media (max-width: 880px){
+      .wrap{ grid-template-columns:1fr; }
+    }
+
+    .brand{
+      padding:28px;
+      border-radius:28px;
+      background: rgba(255,255,255,.16);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255,255,255,.22);
+    }
+
+    h1{
+      margin:0 0 10px;
+      font-size: clamp(44px, 6vw, 76px);
+      letter-spacing:-0.02em;
+      line-height: 0.95;
+    }
+
+    .tagline{
+      margin:0 0 18px;
+      font-size: clamp(16px, 2.2vw, 20px);
+      opacity:.9;
+    }
+
+    .pills{
+      margin:18px 0 0;
+      padding:0;
+      list-style:none;
+      display:flex;
+      flex-direction:column;
+      gap:14px;
+    }
+
+    .pill{
+      background: var(--pill);
+      color: var(--pill-ink);
+      border-radius: 999px;
+      padding: 16px 18px;
+      font-size: 18px;
+      line-height: 1.2;
+      box-shadow: 0 10px 24px rgba(0,0,0,.12);
+      border: 1px solid rgba(10,15,20,.08);
+    }
+
+    .side{
+      padding:22px;
+      border-radius:28px;
+      background: rgba(11,15,20,.82);
+      color:#fff;
+      box-shadow: var(--shadow);
+    }
+
+    .side h2{
+      margin:0 0 10px;
+      font-size: 22px;
+      letter-spacing:-0.01em;
+    }
+
+    .side p{
+      margin:0 0 14px;
+      color: rgba(255,255,255,.86);
+      line-height:1.5;
+      font-size: 15px;
+    }
+
+    .cta{
+      display:flex;
+      gap:10px;
+      flex-wrap:wrap;
+      margin-top:12px;
+    }
+
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:10px;
+      padding: 12px 14px;
+      border-radius: 14px;
+      text-decoration:none;
+      font-weight: 650;
+      border: 1px solid rgba(255,255,255,.18);
+      cursor:pointer;
+      user-select:none;
+    }
+
+    .btn.primary{
+      background:#fff;
+      color:#0b0f14;
+    }
+
+    .btn.ghost{
+      background: transparent;
+      color:#fff;
+    }
+
+    .fineprint{
+      margin-top:14px;
+      font-size: 12px;
+      color: rgba(255,255,255,.72);
+      line-height:1.4;
+    }
+
+    footer{
+      margin-top:18px;
+      font-size: 12px;
+      opacity:.8;
+    }
+  </style>
+</head>
+
+<body>
+  <main class="wrap" role="main">
+    <section class="brand" aria-label="Anseo intro">
+      <h1>anseo.irish</h1>
+      <p class="tagline"><strong>Calm. Local. Online.</strong></p>
+
+      <ul class="pills" aria-label="Key points">
+        <li class="pill">Local conversation space, <strong>ATU Letterkenny</strong> first</li>
+        <li class="pill">For everyday questions, notices, study help, and updates</li>
+        <li class="pill">Chronological posts (no algorithm, no ranking)</li>
+        <li class="pill">Calm and readable</li>
+        <li class="pill">Just a simpler way to talk online</li>
+      </ul>
+    </section>
+
+    <aside class="side" aria-label="Pilot info">
+      <h2>What is this?</h2>
+      <p>
+        A small pilot for the ATU Letterkenny community (and anyone local who wants a calmer space).
+        No hype. Just testing whether local conversation can be simpler.
+      </p>
+
+      <div class="cta">
+        <!-- Replace the email address with yours -->
+        <a class="btn primary" href="mailto:hello@anseo.irish?subject=Anseo%20Pilot%20-%20Interested&body=Hi%20Todd%2C%0A%0AI%27m%20interested%20in%20the%20Anseo%20pilot.%20Please%20keep%20me%20posted.%0A%0AName%3A%0AATU%20(or%20Local)%3A%0A" aria-label="Email to join the pilot">
+          Join the pilot
+        </a>
+
+        <!-- Optional: link to your socials or a Google Form later -->
+        <a class="btn ghost" href="#" onclick="return false;" aria-label="Coming soon">
+          Coming soon
+        </a>
+      </div>
+
+      <p class="fineprint">
+        Not an official ATU platform. Independent pilot. Opt-in. Built to stay calm.
+      </p>
+
+      <footer>
+        © <span id="y"></span> Anseo
+      </footer>
+    </aside>
+  </main>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
